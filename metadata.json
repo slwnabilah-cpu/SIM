@@ -1,0 +1,6 @@
+{
+  "name": "Kost Hazet",
+  "description": "Sistem Informasi Manajemen Kost terintegrasi untuk mengelola cabang Minasa Upa, Tamalate, dan Aroepala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
